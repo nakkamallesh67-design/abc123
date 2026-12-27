@@ -1,0 +1,16 @@
+{
+  "name": "tb-a3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite public --host 0.0.0.0",
+    "preview": "vite preview public --host 0.0.0.0",
+    "build": "rm -rf dist && cp -r public dist",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "wrangler": "^4.0.0"
+  }
+}
